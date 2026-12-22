@@ -1,18 +1,1248 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Project</title>
-</head>
+        <meta
+            name="description"
+            content="Learn CSS Flexbox alignment with interactive playgrounds. Explore justify-content, align-items and the main and cross axes."
+        />
 
-<body>
-    start
+        <meta name="theme-color" content="#fff0d7" />
 
-    <script src="./assets/js/main.js"></script>
-</body>
+        <title>ACADEMY 027 — Flexbox Alignment Playground</title>
 
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- Icons -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+
+        <!-- Styles -->
+        <link rel="stylesheet" href="./assets/css/style.css" />
+
+        <!-- Scripts -->
+        <script src="./assets/js/main.js" defer></script>
+    </head>
+
+    <body>
+        <!-- =========================================
+            BACKGROUND DECORATION
+        ========================================== -->
+
+        <div class="page-background" aria-hidden="true">
+            <div class="background-shape background-shape--one"></div>
+            <div class="background-shape background-shape--two"></div>
+            <div class="background-shape background-shape--three"></div>
+        </div>
+
+        <!-- =========================================
+            HEADER
+        ========================================== -->
+
+        <header class="topbar" id="top">
+            <div class="topbar-inner">
+                <a href="#top" class="brand" aria-label="Academy home">
+                    <span class="brand-icon">
+                        <i class="fa-solid fa-shapes"></i>
+                    </span>
+
+                    <span class="brand-copy">
+                        <strong>ACADEMY</strong>
+                        <small>CREATIVE LEARNING</small>
+                    </span>
+                </a>
+
+                <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                    <a href="#overview" class="nav-link active"> Overview </a>
+
+                    <a href="#concepts" class="nav-link"> Concepts </a>
+
+                    <a href="#playground" class="nav-link"> Playground </a>
+
+                    <a href="#challenge" class="nav-link"> Challenge </a>
+                </nav>
+
+                <div class="topbar-actions">
+                    <div class="lesson-progress">
+                        <span class="progress-label">LESSON</span>
+
+                        <strong>027</strong>
+                    </div>
+
+                    <button
+                        class="menu-toggle"
+                        id="menuToggle"
+                        type="button"
+                        aria-label="Open navigation"
+                        aria-expanded="false"
+                        aria-controls="mainNav"
+                    >
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- =========================================
+            MAIN CONTENT
+        ========================================== -->
+
+        <main>
+            <!-- =====================================
+                01. HERO
+            ====================================== -->
+
+            <section class="hero section" id="overview">
+                <div class="hero-background">
+                    <img
+                        src="./assets/images/bg.jpg"
+                        alt=""
+                        class="hero-background-image"
+                        aria-hidden="true"
+                    />
+
+                    <div class="hero-background-overlay"></div>
+                </div>
+
+                <div class="hero-inner container">
+                    <div class="hero-content">
+                        <div class="hero-eyebrow">
+                            <span class="eyebrow-dot"></span>
+
+                            <span>FRONTEND DEVELOPMENT</span>
+
+                            <span class="eyebrow-divider"></span>
+
+                            <span>LESSON 027</span>
+                        </div>
+
+                        <h1 class="hero-title">
+                            Let's make
+                            <span class="title-highlight">things</span>
+
+                            <span class="title-second-line"> line up! </span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Discover the magic of CSS Flexbox alignment. Move
+                            elements, control spacing and build perfectly
+                            organized layouts.
+                        </p>
+
+                        <div class="hero-topics">
+                            <span class="topic-pill topic-pill--coral">
+                                justify-content
+                            </span>
+
+                            <span class="topic-pill topic-pill--blue">
+                                align-items
+                            </span>
+                        </div>
+
+                        <div class="hero-actions">
+                            <a href="#playground" class="button button-primary">
+                                <span>Start playing</span>
+
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                            <a href="#concepts" class="button button-secondary">
+                                <i class="fa-solid fa-book-open"></i>
+
+                                <span>Explore concepts</span>
+                            </a>
+                        </div>
+
+                        <div class="hero-meta">
+                            <div class="hero-meta-item">
+                                <i class="fa-regular fa-clock"></i>
+
+                                <span>15 MIN LEARNING</span>
+                            </div>
+
+                            <div class="hero-meta-item">
+                                <i class="fa-solid fa-code"></i>
+
+                                <span>INTERACTIVE DEMO</span>
+                            </div>
+
+                            <div class="hero-meta-item">
+                                <i class="fa-solid fa-star"></i>
+
+                                <span>BEGINNER FRIENDLY</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Transparent cartoon character -->
+
+                    <div class="hero-visual">
+                        <div
+                            class="hero-visual-decoration hero-visual-decoration--one"
+                        ></div>
+
+                        <div
+                            class="hero-visual-decoration hero-visual-decoration--two"
+                        ></div>
+
+                        <div class="hero-character-card">
+                            <div class="character-card-label">
+                                <span class="status-dot"></span>
+                                FLEXBOX FRIEND
+                            </div>
+
+                            <img
+                                src="./assets/images/card.png"
+                                alt="Cartoon character"
+                                class="hero-character-image"
+                            />
+
+                            <div class="character-card-caption">
+                                <span class="caption-small">
+                                    YOUR LAYOUT COMPANION
+                                </span>
+
+                                <strong> Ready, set, align! </strong>
+                            </div>
+                        </div>
+
+                        <div class="floating-note floating-note--top">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                            <span>Make it perfect!</span>
+                        </div>
+
+                        <div class="floating-note floating-note--bottom">
+                            <span class="floating-note-icon">↔</span>
+
+                            <span>Move things around</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-bottom container">
+                    <span>SCROLL TO EXPLORE</span>
+
+                    <i class="fa-solid fa-arrow-down"></i>
+
+                    <span class="hero-bottom-line"></span>
+                </div>
+            </section>
+
+            <!-- =====================================
+                02. LESSON INTRODUCTION
+            ====================================== -->
+
+            <section class="intro-section section">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-kicker"> 01 / THE BIG IDEA </span>
+
+                        <h2>
+                            What is
+                            <span>Flexbox?</span>
+                        </h2>
+
+                        <p>
+                            Flexbox is a CSS layout system that helps you
+                            arrange elements inside a container. Think of it as
+                            an invisible organizer for your HTML elements.
+                        </p>
+                    </div>
+
+                    <div class="intro-grid">
+                        <article class="intro-card intro-card--main">
+                            <div class="intro-card-icon">
+                                <i class="fa-solid fa-boxes-stacked"></i>
+                            </div>
+
+                            <span class="card-label">THE CONTAINER</span>
+
+                            <h3>One parent. Multiple children.</h3>
+
+                            <p>
+                                Add display: flex to a parent element and its
+                                direct children become flex items.
+                            </p>
+
+                            <div class="mini-flex-demo">
+                                <div class="mini-flex-item">01</div>
+                                <div class="mini-flex-item">02</div>
+                                <div class="mini-flex-item">03</div>
+                            </div>
+
+                            <code>display: flex;</code>
+                        </article>
+
+                        <article class="intro-card intro-card--secondary">
+                            <div class="intro-card-icon">
+                                <i class="fa-solid fa-arrows-left-right"></i>
+                            </div>
+
+                            <span class="card-label">MAIN AXIS</span>
+
+                            <h3>Horizontal or vertical?</h3>
+
+                            <p>
+                                The main axis follows the flex-direction. By
+                                default, it runs from left to right.
+                            </p>
+
+                            <div class="axis-preview axis-preview--horizontal">
+                                <span>START</span>
+
+                                <div class="axis-line"></div>
+
+                                <span>END</span>
+                            </div>
+                        </article>
+
+                        <article class="intro-card intro-card--tertiary">
+                            <div class="intro-card-icon">
+                                <i class="fa-solid fa-arrows-up-down"></i>
+                            </div>
+
+                            <span class="card-label">CROSS AXIS</span>
+
+                            <h3>Meet the cross axis.</h3>
+
+                            <p>
+                                The cross axis is perpendicular to the main
+                                axis. It changes direction when flex-direction
+                                changes.
+                            </p>
+
+                            <div class="axis-preview axis-preview--vertical">
+                                <span>START</span>
+
+                                <div class="axis-line"></div>
+
+                                <span>END</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+                03. FLEXBOX AXES
+            ====================================== -->
+
+            <section class="axes-section section" id="concepts">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-kicker">
+                            02 / UNDERSTANDING THE AXES
+                        </span>
+
+                        <h2>
+                            Two axes.
+                            <span>Two directions.</span>
+                        </h2>
+
+                        <p>
+                            Before learning alignment properties, understand how
+                            the main and cross axes work.
+                        </p>
+                    </div>
+
+                    <div class="axes-layout">
+                        <div class="axes-visual-card">
+                            <div class="axes-card-header">
+                                <span>FLEX CONTAINER</span>
+
+                                <span class="axes-card-badge">
+                                    ROW DIRECTION
+                                </span>
+                            </div>
+
+                            <div class="axes-diagram">
+                                <div class="axis-label axis-label--main">
+                                    MAIN AXIS →
+                                </div>
+
+                                <div class="axis-label axis-label--cross">
+                                    CROSS AXIS ↓
+                                </div>
+
+                                <div class="axes-items">
+                                    <div class="axes-item">01</div>
+                                    <div class="axes-item">02</div>
+                                    <div class="axes-item">03</div>
+                                </div>
+                            </div>
+
+                            <div class="axes-legend">
+                                <span>
+                                    <i class="legend-dot legend-dot--main"></i>
+                                    Main axis
+                                </span>
+
+                                <span>
+                                    <i class="legend-dot legend-dot--cross"></i>
+                                    Cross axis
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="axes-explanation">
+                            <article class="axis-info">
+                                <span class="axis-info-number">01</span>
+
+                                <div>
+                                    <h3>Main axis</h3>
+
+                                    <p>
+                                        Controlled by
+                                        <code>flex-direction</code>. In the
+                                        default row layout, it moves
+                                        horizontally.
+                                    </p>
+
+                                    <span class="axis-property">
+                                        justify-content
+                                    </span>
+                                </div>
+                            </article>
+
+                            <article class="axis-info">
+                                <span class="axis-info-number">02</span>
+
+                                <div>
+                                    <h3>Cross axis</h3>
+
+                                    <p>
+                                        Always perpendicular to the main axis.
+                                        In a row layout, it moves vertically.
+                                    </p>
+
+                                    <span
+                                        class="axis-property axis-property--blue"
+                                    >
+                                        align-items
+                                    </span>
+                                </div>
+                            </article>
+
+                            <div class="axes-tip">
+                                <i class="fa-solid fa-lightbulb"></i>
+
+                                <p>
+                                    Remember: changing
+                                    <code>flex-direction</code>
+                                    changes the direction of both axes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+                04. JUSTIFY CONTENT
+            ====================================== -->
+
+            <section class="property-section property-section--justify section">
+                <div class="container">
+                    <div class="property-heading">
+                        <div>
+                            <span class="section-kicker">
+                                03 / PROPERTY ONE
+                            </span>
+
+                            <h2>justify-content</h2>
+
+                            <p>
+                                Control how flex items are distributed along the
+                                main axis.
+                            </p>
+                        </div>
+
+                        <div class="property-number">01</div>
+                    </div>
+
+                    <div class="property-intro">
+                        <div class="property-code-card">
+                            <span class="code-card-label"> CSS PROPERTY </span>
+
+                            <pre><code>.container {
+    display: flex;
+    justify-content: center;
+}</code></pre>
+                        </div>
+
+                        <div class="property-description">
+                            <h3>Move elements horizontally.</h3>
+
+                            <p>
+                                With the default flex-direction: row,
+                                justify-content determines how items are
+                                positioned and how free space is distributed
+                                horizontally.
+                            </p>
+
+                            <div class="property-note">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <span>
+                                    The available space inside the container
+                                    affects the result.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- JUSTIFY VALUES -->
+
+                    <div class="alignment-values">
+                        <article class="alignment-value">
+                            <div class="alignment-value-header">
+                                <h3>flex-start</h3>
+
+                                <span>DEFAULT</span>
+                            </div>
+
+                            <p>Items are grouped at the beginning.</p>
+
+                            <div class="alignment-preview justify-start">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                            </div>
+                        </article>
+
+                        <article class="alignment-value">
+                            <div class="alignment-value-header">
+                                <h3>center</h3>
+                            </div>
+
+                            <p>Items are grouped in the center.</p>
+
+                            <div class="alignment-preview justify-center">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                            </div>
+                        </article>
+
+                        <article class="alignment-value">
+                            <div class="alignment-value-header">
+                                <h3>flex-end</h3>
+                            </div>
+
+                            <p>Items are grouped at the end.</p>
+
+                            <div class="alignment-preview justify-end">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                            </div>
+                        </article>
+
+                        <article class="alignment-value">
+                            <div class="alignment-value-header">
+                                <h3>space-between</h3>
+                            </div>
+
+                            <p>Equal space between items.</p>
+
+                            <div class="alignment-preview justify-between">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                            </div>
+                        </article>
+
+                        <article class="alignment-value">
+                            <div class="alignment-value-header">
+                                <h3>space-around</h3>
+                            </div>
+
+                            <p>Equal space around each item.</p>
+
+                            <div class="alignment-preview justify-around">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                            </div>
+                        </article>
+
+                        <article class="alignment-value">
+                            <div class="alignment-value-header">
+                                <h3>space-evenly</h3>
+                            </div>
+
+                            <p>Equal space between all edges.</p>
+
+                            <div class="alignment-preview justify-evenly">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+                05. ALIGN ITEMS
+            ====================================== -->
+
+            <section class="property-section property-section--align section">
+                <div class="container">
+                    <div class="property-heading">
+                        <div>
+                            <span class="section-kicker">
+                                04 / PROPERTY TWO
+                            </span>
+
+                            <h2>align-items</h2>
+
+                            <p>Position flex items along the cross axis.</p>
+                        </div>
+
+                        <div class="property-number">02</div>
+                    </div>
+
+                    <div class="property-intro">
+                        <div class="property-code-card">
+                            <span class="code-card-label"> CSS PROPERTY </span>
+
+                            <pre><code>.container {
+    display: flex;
+    align-items: center;
+}</code></pre>
+                        </div>
+
+                        <div class="property-description">
+                            <h3>Move elements vertically.</h3>
+
+                            <p>
+                                In a default row layout, align-items controls
+                                how flex items are aligned vertically within the
+                                container.
+                            </p>
+
+                            <div class="property-note">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <span>
+                                    The container needs available cross-axis
+                                    space to show the difference clearly.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="alignment-values">
+                        <article class="alignment-value">
+                            <h3>stretch</h3>
+
+                            <p>Items stretch to fill the cross axis.</p>
+
+                            <div class="alignment-preview align-stretch">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                            </div>
+                        </article>
+
+                        <article class="alignment-value">
+                            <h3>flex-start</h3>
+
+                            <p>Items align at the cross-axis start.</p>
+
+                            <div class="alignment-preview align-start">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                            </div>
+                        </article>
+
+                        <article class="alignment-value">
+                            <h3>center</h3>
+
+                            <p>Items align in the middle.</p>
+
+                            <div class="alignment-preview align-center">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                            </div>
+                        </article>
+
+                        <article class="alignment-value">
+                            <h3>flex-end</h3>
+
+                            <p>Items align at the cross-axis end.</p>
+
+                            <div class="alignment-preview align-end">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                            </div>
+                        </article>
+
+                        <article class="alignment-value">
+                            <h3>baseline</h3>
+
+                            <p>Text baselines are aligned.</p>
+
+                            <div class="alignment-preview align-baseline">
+                                <span class="baseline-one">Aa</span>
+                                <span class="baseline-two">Bb</span>
+                                <span class="baseline-three">Cc</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+                06. INTERACTIVE PLAYGROUND
+            ====================================== -->
+
+            <section class="playground-section section" id="playground">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-kicker">
+                            05 / EXPERIMENT TIME
+                        </span>
+
+                        <h2>
+                            Your own
+                            <span>Flexbox playground.</span>
+                        </h2>
+
+                        <p>
+                            Change properties and watch the items move
+                            instantly. Experiment until everything looks just
+                            right!
+                        </p>
+                    </div>
+
+                    <div class="playground-layout">
+                        <!-- CONTROLS -->
+
+                        <aside class="playground-controls">
+                            <div class="controls-header">
+                                <div>
+                                    <span class="controls-label"
+                                        >CONTROL PANEL</span
+                                    >
+                                    <h3>Layout settings</h3>
+                                </div>
+
+                                <span class="controls-icon">
+                                    <i class="fa-solid fa-sliders"></i>
+                                </span>
+                            </div>
+
+                            <!-- FLEX DIRECTION -->
+
+                            <div class="control-group">
+                                <label for="flexDirection">
+                                    Flex direction
+                                </label>
+
+                                <select id="flexDirection">
+                                    <option value="row">row</option>
+                                    <option value="row-reverse">
+                                        row-reverse
+                                    </option>
+                                    <option value="column">column</option>
+                                    <option value="column-reverse">
+                                        column-reverse
+                                    </option>
+                                </select>
+                            </div>
+
+                            <!-- JUSTIFY CONTENT -->
+
+                            <div class="control-group">
+                                <label for="justifyContent">
+                                    justify-content
+                                </label>
+
+                                <select id="justifyContent">
+                                    <option value="flex-start">
+                                        flex-start
+                                    </option>
+                                    <option value="center">center</option>
+                                    <option value="flex-end">flex-end</option>
+                                    <option value="space-between">
+                                        space-between
+                                    </option>
+                                    <option value="space-around">
+                                        space-around
+                                    </option>
+                                    <option value="space-evenly">
+                                        space-evenly
+                                    </option>
+                                </select>
+                            </div>
+
+                            <!-- ALIGN ITEMS -->
+
+                            <div class="control-group">
+                                <label for="alignItems"> align-items </label>
+
+                                <select id="alignItems">
+                                    <option value="stretch">stretch</option>
+                                    <option value="flex-start">
+                                        flex-start
+                                    </option>
+                                    <option value="center">center</option>
+                                    <option value="flex-end">flex-end</option>
+                                    <option value="baseline">baseline</option>
+                                </select>
+                            </div>
+
+                            <!-- GAP -->
+
+                            <div class="control-group">
+                                <div class="control-label-row">
+                                    <label for="flexGap">Gap</label>
+
+                                    <output id="gapValue">12px</output>
+                                </div>
+
+                                <input
+                                    type="range"
+                                    id="flexGap"
+                                    min="0"
+                                    max="48"
+                                    value="12"
+                                />
+                            </div>
+
+                            <!-- CONTAINER HEIGHT -->
+
+                            <div class="control-group">
+                                <div class="control-label-row">
+                                    <label for="containerHeight">
+                                        Container height
+                                    </label>
+
+                                    <output id="heightValue">260px</output>
+                                </div>
+
+                                <input
+                                    type="range"
+                                    id="containerHeight"
+                                    min="160"
+                                    max="420"
+                                    value="260"
+                                    step="10"
+                                />
+                            </div>
+
+                            <!-- ITEM COUNT -->
+
+                            <div class="control-group">
+                                <div class="control-label-row">
+                                    <label for="itemCount">
+                                        Number of items
+                                    </label>
+
+                                    <output id="itemCountValue">3</output>
+                                </div>
+
+                                <input
+                                    type="range"
+                                    id="itemCount"
+                                    min="1"
+                                    max="3"
+                                    value="3"
+                                />
+                            </div>
+
+                            <div class="controls-footer">
+                                <button
+                                    type="button"
+                                    class="button button-reset"
+                                    id="resetPlayground"
+                                >
+                                    <i class="fa-solid fa-rotate-left"></i>
+                                    Reset playground
+                                </button>
+                            </div>
+                        </aside>
+
+                        <!-- PREVIEW -->
+
+                        <div class="playground-preview">
+                            <div class="preview-header">
+                                <div>
+                                    <span class="preview-label">
+                                        LIVE PREVIEW
+                                    </span>
+
+                                    <h3>Watch it move!</h3>
+                                </div>
+
+                                <span class="live-indicator">
+                                    <i></i>
+                                    LIVE
+                                </span>
+                            </div>
+
+                            <div class="preview-stage" id="previewStage">
+                                <div class="flex-container" id="flexContainer">
+                                    <div class="flex-item" data-item="1">
+                                        <span>01</span>
+                                        <small>BOX ONE</small>
+                                    </div>
+
+                                    <div class="flex-item" data-item="2">
+                                        <span>02</span>
+                                        <small>BOX TWO</small>
+                                    </div>
+
+                                    <div class="flex-item" data-item="3">
+                                        <span>03</span>
+                                        <small>BOX THREE</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CURRENT CSS -->
+
+                            <div class="current-css">
+                                <div class="current-css-header">
+                                    <span>CURRENT CSS</span>
+
+                                    <button
+                                        type="button"
+                                        id="copyCss"
+                                        class="copy-button"
+                                    >
+                                        <i class="fa-regular fa-copy"></i>
+                                        Copy code
+                                    </button>
+                                </div>
+
+                                <pre id="generatedCss"><code>.flex-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 12px;
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+                07. COMBINATION CHALLENGE
+            ====================================== -->
+
+            <section class="combination-section section">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-kicker">
+                            06 / PUT THEM TOGETHER
+                        </span>
+
+                        <h2>
+                            Two properties.
+                            <span>One perfect layout.</span>
+                        </h2>
+
+                        <p>
+                            Combine justify-content and align-items to position
+                            elements in two directions.
+                        </p>
+                    </div>
+
+                    <div class="combination-card">
+                        <div class="combination-content">
+                            <span class="combination-label">
+                                THE PERFECT CENTER
+                            </span>
+
+                            <h3>Center anything. Anywhere.</h3>
+
+                            <p>
+                                Want to center an element horizontally and
+                                vertically? Combine both properties.
+                            </p>
+
+                            <pre><code>.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}</code></pre>
+                        </div>
+
+                        <div class="combination-demo">
+                            <div class="combination-demo-container">
+                                <div class="combination-demo-item">
+                                    <i class="fa-solid fa-star"></i>
+
+                                    <span>PERFECTLY CENTERED</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+                08. COMMON MISTAKES
+            ====================================== -->
+
+            <section class="mistakes-section section">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-kicker"> 07 / WATCH OUT </span>
+
+                        <h2>
+                            Little mistakes.
+                            <span>Big differences.</span>
+                        </h2>
+                    </div>
+
+                    <div class="mistakes-grid">
+                        <article class="mistake-card">
+                            <span class="mistake-number">01</span>
+
+                            <h3>Wrong axis?</h3>
+
+                            <p>
+                                Remember that justify-content follows the main
+                                axis, not always the horizontal axis.
+                            </p>
+                        </article>
+
+                        <article class="mistake-card">
+                            <span class="mistake-number">02</span>
+
+                            <h3>No free space?</h3>
+
+                            <p>
+                                Some alignment values are difficult to notice
+                                when the container has no extra available space.
+                            </p>
+                        </article>
+
+                        <article class="mistake-card">
+                            <span class="mistake-number">03</span>
+
+                            <h3>Stretch not working?</h3>
+
+                            <p>
+                                Check whether flex items have explicit
+                                dimensions that prevent stretching.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+                09. FINAL ASSIGNMENT
+            ====================================== -->
+
+            <section class="challenge-section section" id="challenge">
+                <div class="container">
+                    <div class="challenge-card">
+                        <div class="challenge-content">
+                            <span class="challenge-label"> YOUR MISSION </span>
+
+                            <h2>Time to become a Flexbox master!</h2>
+
+                            <p>
+                                Build a layout with three colorful elements.
+                                Center them horizontally and vertically inside
+                                their container.
+                            </p>
+
+                            <div class="challenge-requirements">
+                                <h3>YOUR CHECKLIST</h3>
+
+                                <ul>
+                                    <li>
+                                        <i class="fa-regular fa-circle"></i>
+                                        Create a flex container.
+                                    </li>
+
+                                    <li>
+                                        <i class="fa-regular fa-circle"></i>
+                                        Use justify-content: center.
+                                    </li>
+
+                                    <li>
+                                        <i class="fa-regular fa-circle"></i>
+                                        Use align-items: center.
+                                    </li>
+
+                                    <li>
+                                        <i class="fa-regular fa-circle"></i>
+                                        Add a gap between items.
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <a href="#playground" class="button button-primary">
+                                Practice again
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="challenge-visual">
+                            <div class="challenge-decoration">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+
+                            <div class="challenge-result">
+                                <span>YOUR NEXT SKILL</span>
+
+                                <strong>FLEXBOX</strong>
+
+                                <span class="challenge-stars"> ★ ★ ★ </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+                10. KNOWLEDGE CHECK
+            ====================================== -->
+
+            <section class="knowledge-section section">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-kicker">
+                            08 / TEST YOUR KNOWLEDGE
+                        </span>
+
+                        <h2>
+                            Did it all
+                            <span>click into place?</span>
+                        </h2>
+
+                        <p>
+                            Review what you learned and check your understanding
+                            of Flexbox alignment.
+                        </p>
+                    </div>
+
+                    <div class="knowledge-card">
+                        <div class="knowledge-icon">
+                            <i class="fa-solid fa-puzzle-piece"></i>
+                        </div>
+
+                        <div class="knowledge-content">
+                            <span class="knowledge-label">
+                                SKILLS CHECK 027
+                            </span>
+
+                            <h3>Ready for a little challenge?</h3>
+
+                            <p>
+                                Test your knowledge with practical questions
+                                about main axes, cross axes, justify-content and
+                                align-items.
+                            </p>
+
+                            <div class="knowledge-meta">
+                                <span>
+                                    <i
+                                        class="fa-regular fa-circle-question"
+                                    ></i>
+                                    Multiple questions
+                                </span>
+
+                                <span>
+                                    <i class="fa-solid fa-check-double"></i>
+                                    Multiple answers
+                                </span>
+                            </div>
+                        </div>
+
+                        <a
+                            href="https://freetimezp.github.io/skillscheck-027-flexbox"
+                            class="button button-primary knowledge-button"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Start skills check
+                            <i
+                                class="fa-solid fa-arrow-up-right-from-square"
+                            ></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+                11. NEXT LESSON
+            ====================================== -->
+
+            <section class="next-lesson-section section">
+                <div class="container">
+                    <div class="next-lesson-card">
+                        <span class="next-lesson-label"> KEEP LEARNING </span>
+
+                        <h2>One step closer to mastering CSS.</h2>
+
+                        <p>
+                            Great job! You have completed another step in your
+                            frontend development journey.
+                        </p>
+
+                        <div class="next-lesson-footer">
+                            <span>LESSON 027 / 1000</span>
+
+                            <a href="#top" class="next-lesson-link">
+                                Back to top
+                                <i class="fa-solid fa-arrow-up"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- =========================================
+            FOOTER
+        ========================================== -->
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-inner">
+                    <a href="#top" class="brand footer-brand">
+                        <span class="brand-icon">
+                            <i class="fa-solid fa-shapes"></i>
+                        </span>
+
+                        <span class="brand-copy">
+                            <strong>ACADEMY</strong>
+                            <small>CREATIVE LEARNING</small>
+                        </span>
+                    </a>
+
+                    <p>Learn. Experiment. Create.</p>
+
+                    <span class="footer-copyright">
+                        © 2026 ACADEMY · LESSON 027
+                    </span>
+                </div>
+            </div>
+        </footer>
+    </body>
 </html>
